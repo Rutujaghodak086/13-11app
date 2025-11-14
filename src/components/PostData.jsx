@@ -26,7 +26,7 @@ const PostData = () => {
     }, []);
 
     if (loading) return <div className="text-4xl">Loading...</div>
-    if (error) return <div className="text-4xl text-red-500">{error}</div>
+    if (error) return <div className="text-5xl text-red-500">{error}</div>
     return (
         <div>
             <h1 className="text-center text-5xl my-8">

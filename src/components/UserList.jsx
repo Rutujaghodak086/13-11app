@@ -25,7 +25,7 @@ const UserList = () => {
     }, []);
 
     if (loading) return <div className="text-4xl">Loading...</div>
-    if (error) return <div className="text-4xl text-red-500">{error}</div>
+    if (error) return <div className="text-4xl text-red-600">{error}</div>
 
 
 
